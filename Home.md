@@ -2,6 +2,6 @@
 
 ## Team Rosso
 
-Obbiettivi:
-DB + Dashboard per output dati del vino selezionato;
-Display 
+### Obbiettivi:
+### DB + Dashboard per output dati del vino selezionato;
+### Display 
